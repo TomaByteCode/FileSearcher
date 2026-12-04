@@ -3,7 +3,12 @@
 Česká desktopová aplikace pro vyhledávání souborů ve zvolené složce a jejích
 podsložkách. Používá Python a Tkinter a nepotřebuje žádné balíčky z pipu.
 
-## Spuštění
+## Spuštění ve Windows
+
+Stáhněte [FileSearcher.exe z GitHub Releases](https://github.com/TomaByteCode/FileSearcher/releases/latest/download/FileSearcher.exe)
+a otevřete ho dvojklikem. Aplikace je určená pro 64bitové Windows a Python je součástí souboru.
+
+## Spuštění ze zdrojového kódu
 
 Potřebujete Python 3.9 nebo novější. Otevřete terminál ve složce projektu.
 
@@ -53,13 +58,17 @@ python -m unittest -v
 Podle systému použijte případně `py -3 -m unittest -v` nebo
 `python3 -m unittest -v`.
 
-## Zveřejnění na GitHubu
+## Sestavení pro Windows
 
-Vytvořte na GitHubu veřejný prázdný repozitář `TomaByteCode/FileSearcher`.
-Při vytváření ponechte volby pro README, .gitignore a licenci nezaškrtnuté.
-Pokud používáte připravený ZIP s historií Gitu, rozbalte ho a ve složce
-`FileSearcher` spusťte:
+GitHub Actions spouští testy, sestavuje `FileSearcher.exe` a ověřuje, že aplikace
+otevře okno. Soubor z úspěšného sestavení najdete v sekci **Artifacts** pod
+názvem **FileSearcher-Windows-x64**.
 
-```bash
-git push -u origin main
+Pro místní sestavení spusťte ve Windows:
+
+```powershell
+py -3 -m pip install PyInstaller==6.19.0
+py -3 -m PyInstaller --onefile --windowed --name FileSearcher file_searcher.py
 ```
+
+Výsledný soubor bude v `dist/FileSearcher.exe`.
