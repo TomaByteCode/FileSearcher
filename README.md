@@ -5,8 +5,10 @@ podsložkách. Používá Python a Tkinter a nepotřebuje žádné balíčky z p
 
 ## Spuštění ve Windows
 
-Stáhněte [FileSearcher.exe z GitHub Releases](https://github.com/TomaByteCode/FileSearcher/releases/latest/download/FileSearcher.exe)
-a otevřete ho dvojklikem. Aplikace je určená pro 64bitové Windows a Python je součástí souboru.
+Otevřete poslední úspěšný běh v [GitHub Actions](https://github.com/TomaByteCode/FileSearcher/actions/workflows/windows.yml).
+V sekci **Artifacts** stáhněte **FileSearcher-Windows-x64**, rozbalte ZIP
+a otevřete `FileSearcher.exe` dvojklikem. Aplikace je určená pro 64bitové
+Windows a Python je součástí souboru.
 
 ## Spuštění ze zdrojového kódu
 
